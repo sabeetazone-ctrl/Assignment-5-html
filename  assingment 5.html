@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Board</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #333; /* Dark background for contrast */
+            flex-direction: column;
+        }
+
+        .chessboard {
+            display: grid;
+            grid-template-columns: repeat(8, 60px); /* 8 columns, 60px wide each */
+            grid-template-rows: repeat(8, 60px);    /* 8 rows, 60px high each */
+            border: 2px solid #555; /* Border around the board */
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .square {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px; /* Adjust size for piece icons */
+        }
+
+        /* NEW COLORS for the board squares */
+        .light {
+            background-color: #f0d9b5; /* Light square color (e.g., off-white/beige) */
+        }
+
+        .dark {
+            background-color: #b58863; /* Dark square color (e.g., brown/dark tan) */
+        }
+
+        /* Styling for the pieces - using unicode characters for simplicity */
+        .piece {
+            cursor: grab; /* Indicate draggable (though not functional here) */
+        }
+
+        /* Black pieces color */
+        .piece.black {
+            color: #303030; /* Darker color for black pieces */
+        }
+
+        /* White pieces color */
+        .piece.white {
+            color: #f0f0f0; /* Lighter color for white pieces */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="chessboard">
+        <div class="square dark"><span class="piece black">&#9820;</span></div> <div class="square light"><span class="piece black">&#9822;</span></div> <div class="square dark"><span class="piece black">&#9821;</span></div> <div class="square light"><span class="piece black">&#9819;</span></div> <div class="square dark"><span class="piece black">&#9818;</span></div> <div class="square light"><span class="piece black">&#9821;</span></div> <div class="square dark"><span class="piece black">&#9822;</span></div> <div class="square light"><span class="piece black">&#9820;</span></div> <div class="square light"><span class="piece black">&#9823;</span></div> <div class="square dark"><span class="piece black">&#9823;</span></div>
+        <div class="square light"><span class="piece black">&#9823;</span></div>
+        <div class="square dark"><span class="piece black">&#9823;</span></div>
+        <div class="square light"><span class="piece black">&#9823;</span></div>
+        <div class="square dark"><span class="piece black">&#9823;</span></div>
+        <div class="square light"><span class="piece black">&#9823;</span></div>
+        <div class="square dark"><span class="piece black">&#9823;</span></div>
+
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        <div class="square light"></div>
+        <div class="square dark"></div>
+        
+        <div class="square dark"><span class="piece white">&#9817;</span></div> <div class="square light"><span class="piece white">&#9817;</span></div>
+        <div class="square dark"><span class="piece white">&#9817;</span></div>
+        <div class="square light"><span class="piece white">&#9817;</span></div>
+        <div class="square dark"><span class="piece white">&#9817;</span></div>
+        <div class="square light"><span class="piece white">&#9817;</span></div>
+        <div class="square dark"><span class="piece white">&#9817;</span></div>
+        <div class="square light"><span class="piece white">&#9817;</span></div>
+
+        <div class="square light"><span class="piece white">&#9814;</span></div> <div class="square dark"><span class="piece white">&#9816;</span></div> <div class="square light"><span class="piece white">&#9815;</span></div> <div class="square dark"><span class="piece white">&#9813;</span></div> <div class="square light"><span class="piece white">&#9812;</span></div> <div class="square dark"><span class="piece white">&#9815;</span></div> <div class="square light"><span class="piece white">&#9816;</span></div> <div class="square dark"><span class="piece white">&#9814;</span></div> </div>
+
+</body>
+</html>
